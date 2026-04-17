@@ -1,4 +1,4 @@
 Nome: Luiz Felipe de Souza Damasceno
 Matrícula: 1651358
 
-![Print da tela](img/print.png)
+![print](img/print.png)
